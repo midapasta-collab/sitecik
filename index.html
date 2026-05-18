@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Mida Pasta Cafe</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: #f7f3ef;
+      color: #2b1d16;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HERO -->
+  <section class="relative h-screen flex items-center justify-center overflow-hidden">
+
+    <img
+      src="WhatsApp Image 2026-05-16 at 13.21.19.jpeg"
+      class="absolute inset-0 w-full h-full object-cover"
+      alt="Cafe"
+    />
+
+    <div class="absolute inset-0 bg-black/50"></div>
+
+    <div class="relative z-10 text-center px-6">
+
+      <h1 class="text-7xl md:text-8xl font-bold tracking-[10px] text-white">
+        MIDA
+      </h1>
+
+      <p class="mt-4 text-2xl text-gray-200">
+        Fırın • Pasta • Cafe
+      </p>
+
+      <p class="mt-8 max-w-2xl mx-auto text-lg leading-8 text-gray-300">
+        Taze kahveler, özel tatlılar ve sıcak atmosferiyle
+        Pendik’in yeni buluşma noktası.
+      </p>
+
+      <a
+        href="#menu"
+        class="inline-block mt-10 bg-white text-black px-8 py-4 rounded-2xl text-lg font-semibold shadow-2xl hover:scale-105 transition"
+      >
+        Menüyü İncele
+      </a>
+
+    </div>
+  </section>
+
+  <!-- HAKKIMIZDA -->
+  <section class="py-24 px-6 md:px-16">
+
+    <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-14 items-center">
+
+      <div>
+
+        <h2 class="text-5xl font-bold">
+          Mida Hakkında
+        </h2>
+
+        <p class="mt-8 text-lg leading-8 text-[#5b4638]">
+          Mida Pasta Cafe, kaliteli kahve deneyimini taze tatlılarla
+          buluşturan modern bir yaşam alanıdır. Günlük hazırlanan ürünler,
+          özel reçeteler ve sıcak atmosferimizle misafirlerimize keyifli
+          bir deneyim sunuyoruz.
+        </p>
+
+        <p class="mt-6 text-lg leading-8 text-[#5b4638]">
+          İster kahve molası verin ister arkadaşlarınızla keyifli vakit
+          geçirin, Mida her anınıza lezzet katmak için burada.
+        </p>
+
+      </div>
+
+      <img
+        src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?q=80&w=1400&auto=format&fit=crop"
+        class="h-[500px] w-full object-cover rounded-[32px] shadow-2xl"
+        alt="Coffee"
+      />
+
+    </div>
+
+  </section>
+
+  <!-- MENU -->
+  <section id="menu" class="bg-white py-24 px-6 md:px-16">
+
+    <div class="max-w-7xl mx-auto">
+
+      <div class="text-center">
+
+        <h2 class="text-5xl font-bold">
+          Öne Çıkan Lezzetler
+        </h2>
+
+        <p class="mt-4 text-lg text-[#6b5a4f]">
+          En sevilen kahve ve tatlılarımız
+        </p>
+
+      </div>
+
+      <div class="mt-16 grid md:grid-cols-3 gap-8">
+
+        <!-- CARD -->
+        <div class="bg-[#f8f5f1] rounded-[32px] overflow-hidden shadow-xl hover:-translate-y-2 transition">
+
+          <img
+            src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?q=80&w=1200&auto=format&fit=crop"
+            class="h-64 w-full object-cover"
+            alt="Latte"
+          />
+
+          <div class="p-8">
+
+            <h3 class="text-3xl font-bold">
+              Latte
+            </h3>
+
+            <p class="mt-4 text-lg text-[#6b5a4f] leading-7">
+              Yoğun espresso ve kremsi süt dengesi.
+            </p>
+
+          </div>
+
+        </div>
+
+        <!-- CARD -->
+        <div class="bg-[#f8f5f1] rounded-[32px] overflow-hidden shadow-xl hover:-translate-y-2 transition">
+
+          <img
+            src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=1200&auto=format&fit=crop"
+            class="h-64 w-full object-cover"
+            alt="Cappuccino"
+          />
+
+          <div class="p-8">
+
+            <h3 class="text-3xl font-bold">
+              Cappuccino
+            </h3>
+
+            <p class="mt-4 text-lg text-[#6b5a4f] leading-7">
+              Kadifemsi süt köpüğü ile klasik lezzet.
+            </p>
+
+          </div>
+
+        </div>
+
+        <!-- CARD -->
+        <div class="bg-[#f8f5f1] rounded-[32px] overflow-hidden shadow-xl hover:-translate-y-2 transition">
+
+          <img
+            src="https://images.unsplash.com/photo-1551024601-bec78aea704b?q=80&w=1200&auto=format&fit=crop"
+            class="h-64 w-full object-cover"
+            alt="San Sebastian"
+          />
+
+          <div class="p-8">
+
+            <h3 class="text-3xl font-bold">
+              San Sebastian
+            </h3>
+
+            <p class="mt-4 text-lg text-[#6b5a4f] leading-7">
+              Akışkan kıvamlı premium tatlı.
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ŞUBELER -->
+  <section class="bg-[#2b1d16] text-white py-24 px-6 md:px-16">
+
+    <div class="max-w-7xl mx-auto">
+
+      <div class="text-center">
+
+        <h2 class="text-5xl font-bold">
+          Şubelerimiz
+        </h2>
+
+        <p class="mt-4 text-lg text-gray-300">
+          Size en yakın Mida şubesini ziyaret edin
+        </p>
+
+      </div>
+
+      <div class="mt-16 grid lg:grid-cols-2 gap-10">
+
+        <!-- Pendik -->
+        <div class="bg-white/10 rounded-[32px] overflow-hidden shadow-2xl">
+
+          <img
+            src="../mida/WhatsApp Image 2026-05-16 at 13.21.19 (2).jpeg"
+            class="h-72 w-full object-cover"
+            alt="Pendik Şubesi"
+          />
+
+          <div class="p-8">
+
+            <h3 class="text-4xl font-bold">
+              Pendik Şubesi
+            </h3>
+
+            <p class="mt-5 text-lg leading-8 text-gray-300">
+              Modern atmosferi ve özel kahveleriyle Pendik’te sıcak bir
+              buluşma noktası.
+            </p>
+
+            <div class="mt-6 space-y-3 text-lg text-gray-200">
+              <p>📍 Pendik / İstanbul</p>
+              <p>📞 +90 5XX XXX XX XX</p>
+              <p>🕒 08:00 - 00:00</p>
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- Kartal -->
+        <div class="bg-white/10 rounded-[32px] overflow-hidden shadow-2xl">
+
+          <img
+            src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1400&auto=format&fit=crop"
+            class="h-72 w-full object-cover"
+            alt="Kartal Şubesi"
+          />
+
+          <div class="p-8">
+
+            <h3 class="text-4xl font-bold">
+              Kartal Şubesi
+            </h3>
+
+            <p class="mt-5 text-lg leading-8 text-gray-300">
+              Ferah ortamı, tatlı çeşitleri ve kahve deneyimiyle yeni nesil
+              cafe keyfi.
+            </p>
+
+            <div class="mt-6 space-y-3 text-lg text-gray-200">
+              <p>📍 Kartal / İstanbul</p>
+              <p>📞 +90 5XX XXX XX XX</p>
+              <p>🕒 08:00 - 00:00</p>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- İLETİŞİM -->
+  <section class="py-24 px-6 md:px-16 bg-white">
+
+    <div class="max-w-4xl mx-auto text-center">
+
+      <h2 class="text-5xl font-bold">
+        İletişim
+      </h2>
+
+      <p class="mt-6 text-lg leading-8 text-[#5b4638]">
+        Rezervasyon, toplu sipariş veya iş birlikleri için bize ulaşın.
+      </p>
+
+      <div class="mt-12 grid md:grid-cols-3 gap-6">
+
+        <div class="bg-[#f7f3ef] rounded-3xl p-8 shadow-lg">
+
+          <h3 class="text-2xl font-bold">
+            Telefon
+          </h3>
+
+          <p class="mt-4 text-lg">
+            +90 533 503 6432
+
+        </div>
+
+        <div class="bg-[#f7f3ef] rounded-3xl p-8 shadow-lg">
+
+          <h3 class="text-2xl font-bold">
+            E-Mail
+          </h3>
+
+          <p class="mt-4 text-lg">
+            midapasta@gmail.com
+          </p>
+
+        </div>
+
+        <div class="bg-[#f7f3ef] rounded-3xl p-8 shadow-lg">
+
+          <h3 class="text-2xl font-bold">
+            Instagram
+          </h3>
+
+          <p class="mt-4 text-lg">
+            @midapastacafe
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-[#1c120d] py-8 text-center text-gray-400">
+    © 2026 Mida Pasta Cafe • Tüm Hakları Saklıdır
+  </footer>
+
+</body>
+</html>
